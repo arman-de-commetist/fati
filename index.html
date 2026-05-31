@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>FAMA — Safe Space & Wellness Storyboard for Figma</title>
+   <!-- Tailwind CSS -->
+   <script src="https://cdn.tailwindcss.com"></script>
+   <!-- FontAwesome Icons -->
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+   <!-- Google Fonts -->
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+   
+   <!-- -->
+   <script>
+       tailwind.config = {
+           theme: {
+               extend: {
+                   fontFamily: {
+                       sans: ['Inter', 'sans-serif'],
+                       serif: ['Playfair Display', 'serif'],
+                   },
+                   colors: {
+                       fama: {
+                           50: '#F5F1EC',       // Warm beige background
+                           100: '#E8E4DC',      // Slightly darker beige
+                           300: '#ABB596',      // Sage leaf
+                           500: '#76845F',      // Primary Olive Green
+                           600: '#626F4E',      // Darker Olive for text/buttons
+                           700: '#4D573D',      // Deepest Olive
+                           950: '#22271B',      // Dark Slate/Olive
+                       },
+                       lavender: {
+                           100: '#EAE5F4',
+                           400: '#B8A7D9',      // Accent Lavender
+                       },
+                       warmRose: {
+                           50: '#FAF2F2',
+                           100: '#F5E6E6',
+                           300: '#E2B4B4',      // Soft Rose Accent
+                       },
+                       sand: {
+                           50: '#FAF9F6',
+                           100: '#FAF1EC',
+                           200: '#EBE6DF',
+                       }
+                   },
+                   boxShadow: {
+                       'soft': '0 8px 30px rgba(118, 132, 95, 0.05)',
+                       'medium': '0 12px 40px rgba(118, 132, 95, 0.1)',
+                   }
+               }
+           }
+       }
+   </script>
+   
+   <style>
+       body {
+           background-color: #0F110A; /* Deep dark UI designer space background */
+           color: #4E433F;
+           font-family: 'Inter', sans-serif;
+       }
+       /* Mobile Screen Frames exactly calibrated for 1:1 Figma representation (375x812px) */
+       .figma-frame {
+           width: 375px;
+           height: 812px;
+           background-color: #FAF9F6;
+           position: relative;
+           overflow: hidden;
+           display: flex;
+           flex-direction: column;
+           border-radius: 40px;
+           border: 1px solid rgba(255, 255, 255, 0.08);
+           box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+           transition: transform 0.2s ease-in-out;
+       }
+       .figma-frame:hover {
+           transform: translateY(-4px);
+           border-color: rgba(171, 181, 150, 0.4);
+       }
+       .no-scrollbar::-webkit-scrollbar { display: none; }
+       .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+   </style>
+
+ 
+   <!-- Canvas Meta Info Bar -->
+   <div class="max-w-[1700px] mx-auto mb-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-6 border-b border-white/10 pb-8">
+       <div>
+           <span class="text-xs font-bold text-fama-300 uppercase tracking-widest bg-fama-500/10 px-3 py-1 rounded-full border border-fama-500/20">Figma Ready Canvas</span>
+           <h1 class="text-4xl font-extrabold tracking-tight text-white mt-3 font-serif">FAMA — Карта экранов (iOS Storyboard)</h1>
+           <p class="text-neutral-400 text-sm mt-1">Оптимизировано для мгновенного импорта в Figma через <span class="text-fama-300 font-semibold">html.to.design</span>. 15 готовых макетов без лишнего интерфейса симулятора.
+
+</p>
+       </div>
+       <div class="flex items-center gap-3">
+           <span class="text-xs text-neutral-400 font-medium">Сетка: <b class="text-white">Auto Grid</b></span>
+           <div class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></div>
+           <span class="text-xs text-neutral-400 font-medium">Версия: <b class="text-white">v2.1 Pro</b></span>
+       </div>
+   </div>
+ 
+   <!-- -->
+   <!-- Figma Workspace Board -->
+   <div class="flex flex-wrap gap-10 justify-center max-w-[1800px] mx-auto">
+ 
+       <!-- ========================================== -->
+       <!-- SCREEN 1: SPLASH & AUTH HUB (главная/image_07fb48) -->
+       <!-- ========================================== -->
+       <div class="flex flex-col gap-3">
+           <div class="flex justify-between items-center px-2">
+               <span class="text-xs font-bold text-neutral-400 uppercase tracking-wider">01. Welcome Screen (Splash)</span>
+               <span class="text-[10px] bg-neutral-800 text-fama-300 px-2 py-0.5 rounded font-mono">375x812</span>
+           </div>
+           <div class="figma-frame">
+               <!-- Status Bar -->
+               <div class="w-full h-11 px-6 pt-3 flex justify-between items-center text-xs font-semibold text-fama-950 z-30 select-none">
+                   <span>9:41</span>
+                   <div class="w-20 h-4 bg-black rounded-full mx-auto absolute left-1/2 transform -translate-x-1/2 top-3"></div>
+                   <div class="flex items-center gap-1.5"><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></div>
+               </div>
+ 
+               <!-- Content Area -->
+               <div class="flex-1 flex flex-col justify-between items-center px-8 py-8">
+                   <div></div>
+                   <div class="flex flex-col items-center text-center w-full">
+                       <!-- Precise SVG laurel wreath shield logo from image_07fb48.png -->
+                       <div class="w-40 h-40 relative flex items-center justify-center mb-4">
+                           <svg viewBox="0 0 200 200" class="w-full h-full text-fama-500" fill="none" stroke="currentColor" stroke-width="1.3">
+                               <path d="M65 48 C65 48 100 38 135 48 C135 48 135 105 100 142 C65 105 65 48 65 48 Z" stroke-width="1.2" />
+                               <text x="100" y="94" font-family="'Playfair Display', serif" font-size="25" font-weight="600" fill="currentColor" text-anchor="middle" stroke="none" letter-spacing="1">FAM</text>
+                               <path d="M100 110 L102.5 115 L100 120 L97.5 115 Z" fill="currentColor" stroke="none" />
+                               <!-- Left Wreath -->
+                               <path d="M54 135 C 38 105, 38 72, 54 50" stroke-linecap="round" />
+                               <path d="M52 126 C 45 124, 42 118, 48 116 C 50 119, 52 124, 52 126 Z" fill="currentColor" stroke="none" />
+                               <path d="M46 112 C 39 110, 36 104, 42 102 C 45 105, 46 110, 46 112 Z" fill="currentColor" stroke="none" />
+                               <path d="M43 96 C 35 94, 32 88, 38 86 C 41 89, 43 94, 43 96 Z" fill="currentColor" stroke="none" />
+                               <path d="M43 80 C 35 78, 32 72, 38 70 C 41 73, 43 78, 43 80 Z" fill="currentColor" stroke="none" />
+                               <!-- Right Wreath -->
+                               <path d="M146 135 C 162 105, 162 72, 146 50" stroke-linecap="round" />
+                               <path d="M148 126 C 155 124, 158 118, 152 116 C 150 119, 148 124, 148 126 Z" fill="currentColor" stroke="none" />
+                               <path d="M154 112 C 161 110, 164 104, 158 102 C 155 105, 154 110, 154 112 Z" fill="currentColor" stroke="none" />
+                               <path d="M157 96 C 165 94, 168 88, 162 86 C 159 89, 157 94, 157 96 Z" fill="currentColor" stroke="none" />
+                               <path d="M157 80 C 165 78, 168 72, 162 70 C 159 73, 157 78, 157 80 Z" fill="currentColor" stroke="none" />
+
+> ARMAN_a_999:
+                           </svg>
+                       </div>
+                       <h2 class="text-3xl font-bold tracking-tight text-fama-950 font-serif">Добро пожаловать</h2>
+                       <span class="text-xs text-neutral-400 tracking-wide mt-2">Безопасное пространство для девушек</span>
+                   </div>
+ 
+                   <div class="w-full space-y-3 pb-4">
+                       <button class="w-full border border-fama-500/30 text-fama-500 py-3 rounded-full font-medium text-sm bg-white">войти</button>
+                       <button class="w-full border border-fama-500/30 text-fama-500 py-3 rounded-full font-medium text-sm bg-white">регистрация</button>
+                   </div>
+               </div>
+               <!-- iOS Home Bar -->
+               <div class="w-full h-5 flex justify-center items-center pb-2 bg-white"><div class="w-32 h-1 bg-neutral-900 rounded-full"></div></div>
+           </div>
+       </div>
+ 
+       <!-- -->
+       <!-- ========================================== -->
+       <!-- SCREEN 2: REGISTRATION & SAFETY CHECK      -->
+       <!-- ========================================== -->
+       <div class="flex flex-col gap-3">
+           <div class="flex justify-between items-center px-2">
+               <span class="text-xs font-bold text-neutral-400 uppercase tracking-wider">02. Safety Onboarding</span>
+               <span class="text-[10px] bg-neutral-800 text-fama-300 px-2 py-0.5 rounded font-mono">375x812</span>
+           </div>
+           <div class="figma-frame">
+               <!-- Status Bar -->
+               <div class="w-full h-11 px-6 pt-3 flex justify-between items-center text-xs font-semibold text-fama-950 z-30 select-none">
+                   <span>9:41</span>
+                   <div class="w-20 h-4 bg-black rounded-full mx-auto absolute left-1/2 transform -translate-x-1/2 top-3"></div>
+                   <div class="flex items-center gap-1.5"><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></div>
+               </div>
+ 
+               <!-- Content Area -->
+               <div class="flex-1 px-6 py-4 flex flex-col justify-between">
+                   <div>
+                       <div class="flex items-center gap-2 mb-6">
+                           <button class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-fama-500"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+                           <span class="text-sm font-semibold text-fama-500">Проверка безопасности</span>
+                       </div>
+                       
+                       <h3 class="font-serif text-xl font-bold text-fama-950 mb-1">Создание аккаунта</h3>
+                       <p class="text-xs text-neutral-400 mb-6 leading-relaxed">FAMA — только женское пространство. Подтвердите ваш пол, ответив на контрольный вопрос:</p>
+                       
+                       <!-- Control Security Question Box -->
+                       <div class="bg-fama-50 p-4 rounded-2xl border border-neutral-100/50 mb-6">
+                           <span class="block text-xs font-bold text-fama-950 mb-3 leading-snug">Что означает аббревиатура ПМС?</span>
+                           <div class="space-y-2.5">
+                               <label class="flex items-center gap-3 p-3 bg-white border border-fama-100/60 rounded-xl">
+                                   <input type="radio" checked class="w-4 h-4 text-fama-500 focus:ring-0">
+                                   <span class="text-xs font-medium text-neutral-700">Предменструальный синдром</span>
+                               </label>
+                               <label class="flex items-center gap-3 p-3 bg-white border border-fama-100/60 rounded-xl">
+                                   <input type="radio" class="w-4 h-4 text-fama-500 focus:ring-0">
+                                   <span class="text-xs font-medium text-neutral-700">Посттравматический стресс</span>
+                               </label>
+                           </div>
+
+> ARMAN_a_999:
+                       </div>
+ 
+                       <!-- Onboarding Fields -->
+                       <div class="space-y-3.5">
+                           <div>
+                               <label class="block text-[10px] font-bold uppercase tracking-wider text-neutral-400 mb-1">Имя</label>
+                               <input type="text" value="Sofia" class="w-full px-4 py-3 bg-white border border-neutral-100 rounded-xl text-xs focus:outline-none focus:ring-1 focus:ring-fama-300">
+                           </div>
+                           <div>
+                               <label class="block text-[10px] font-bold uppercase tracking-wider text-neutral-400 mb-1">Интересы</label>
+                               <div class="flex flex-wrap gap-1.5 mt-1">
+                                   <span class="px-3 py-1 bg-fama-500 text-white rounded-full text-[10px] font-semibold">Самопознание</span>
+                                   <span class="px-3 py-1 bg-neutral-100 text-neutral-500 rounded-full text-[10px] font-semibold">Йога</span>
+                                   <span class="px-3 py-1 bg-neutral-100 text-neutral-500 rounded-full text-[10px] font-semibold">Отношения</span>
+                               </div>
+                           </div>
+                       </div>
+                   </div>
+ 
+                   <button class="w-full bg-fama-500 text-white py-3.5 rounded-full text-xs font-bold uppercase tracking-wider mb-2">Создать профиль</button>
+               </div>
+               <!-- iOS Home Bar -->
+               <div class="w-full h-5 flex justify-center items-center pb-2 bg-white"><div class="w-32 h-1 bg-neutral-900 rounded-full"></div></div>
+           </div>
+       </div>
+ 
+       <!-- -->
+       <!-- ========================================== -->
+       <!-- SCREEN 3: HOME MAIN                        -->
+       <!-- ========================================== -->
+       <div class="flex flex-col gap-3">
+           <div class="flex justify-between items-center px-2">
+               <span class="text-xs font-bold text-neutral-400 uppercase tracking-wider">03. Dashboard Home</span>
+               <span class="text-[10px] bg-neutral-800 text-fama-300 px-2 py-0.5 rounded font-mono">375x812</span>
+           </div>
+           <div class="figma-frame">
+               <!-- Status Bar -->
+               <div class="w-full h-11 px-6 pt-3 flex justify-between items-center text-xs font-semibold text-fama-950 z-30 select-none">
+                   <span>9:41</span>
+                   <div class="w-20 h-4 bg-black rounded-full mx-auto absolute left-1/2 transform -translate-x-1/2 top-3"></div>
+                   <div class="flex items-center gap-1.5"><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></div>
+               </div>
+ 
+               <!-- Header with Logo and Welcome Greeting -->
+               <div class="px-6 pt-3 flex flex-col items-center text-center">
+                   <!-- SVG Wreath Shield Logo -->
+                   <div class="w-16 h-16 relative flex items-center justify-center">
+                       <svg viewBox="0 0 200 200" class="w-full h-full text-fama-300" fill="none" stroke="currentColor" stroke-width="1.5">
+                           <path d="M65 48 C65 48 100 38 135 48 C135 48 135 105 100 142 C65 105 65 48 65 48 Z" stroke-width="1.2" />
+                           <text x="100" y="94" font-family="'Playfair Display', serif" font-size="24" font-weight="600" fill="currentColor" text-anchor="middle" stroke="none" letter-spacing="1">FAM</text>
+                           <path d="M100 110 L102.5 115 L100 120 L97.5 115 Z" fill="currentColor" stroke="none" />
+                           <path d="M54 135 C 38 105, 38 72, 54 50" stroke-linecap="round" />
+                           <path d="M146 135 C 162 105, 162 72, 146 50" stroke-linecap="round" />
+                       </svg>
+                       <button class="absolute top-3 -right-24 text-fama-950 text-base"><i class="fa-regular fa-bell"></i></button>
+
+> ARMAN_a_999:
+                   </div>
+ 
+                   <span class="text-lavender-400 font-semibold text-xs tracking-wide mt-1.5">Good morning</span>
+                   <h2 class="text-3xl font-bold text-fama-500 mt-0.5 tracking-tight font-serif">Sofia</h2>
+               </div>
+ 
+               <!-- Mood Selector -->
+               <div class="px-6 pt-4">
+                   <div class="bg-white/80 p-3 rounded-2xl border border-neutral-100 shadow-soft text-center">
+                       <span class="block text-[10px] font-bold text-neutral-400 uppercase tracking-widest mb-2">Как вашенастроение сегодня?</span>
+                       <div class="flex justify-around text-lg">
+                           <span>😊</span><span class="opacity-50">🥰</span><span class="opacity-50">😴</span><span class="opacity-50">🥺</span><span class="opacity-50">😣</span>
+                       </div>
+                   </div>
+               </div>
+ 
+               <!-- 4 Large Category Cards Grid -->
+               <div class="flex-1 px-6 pt-4 grid grid-cols-2 gap-3.5">
+                   <div class="bg-white rounded-[24px] p-4 shadow-soft border border-neutral-100/40 flex flex-col justify-between items-start h-[115px]">
+                       <div class="w-10 h-10 rounded-full bg-red-100/50 flex items-center justify-center text-red-400 text-lg">
+                           <i class="fa-solid fa-brain"></i>
+                       </div>
+                       <span class="text-xs font-semibold text-fama-950">Psychologists</span>
+                   </div>
+ 
+                   <div class="bg-white rounded-[24px] p-4 shadow-soft border border-neutral-100/40 flex flex-col justify-between items-start h-[115px]">
+                       <div class="w-10 h-10 rounded-full bg-indigo-100/50 flex items-center justify-center text-indigo-400 text-lg">
+                           <i class="fa-solid fa-book-open"></i>
+                       </div>
+                       <span class="text-xs font-semibold text-fama-950">Library</span>
+                   </div>
+ 
+                   <div class="bg-white rounded-[24px] p-4 shadow-soft border border-neutral-100/40 flex flex-col justify-between items-start h-[115px]">
+                       <div class="w-10 h-10 rounded-full bg-amber-100/50 flex items-center justify-center text-amber-500 text-lg">
+                           <i class="fa-solid fa-dumbbell"></i>
+                       </div>
+                       <span class="text-xs font-semibold text-fama-950">Fitness</span>
+                   </div>
+ 
+                   <div class="bg-white rounded-[24px] p-4 shadow-soft border border-neutral-100/40 flex flex-col justify-between items-start h-[115px]">
+                       <div class="w-10 h-10 rounded-full bg-sky-100/50 flex items-center justify-center text-sky-400 text-lg">
+                           <i class="fa-solid fa-star"></i>
+                       </div>
+                       <span class="text-xs font-semibold text-fama-950">Events</span>
+                   </div>
+               </div>
+ 
+               <!-- Bottom Navigation Bar -->
+               <div class="w-full h-20 bg-white/95 border-t border-neutral-100/80 flex justify-around items-center px-4 shrink-0 shadow-soft pb-2">
+                   <button class="flex flex-col items-center justify-center text-fama-500">
+                       <i class="fa-solid fa-leaf text-base"></i>
+                       <span class="text-[9px] font-bold mt-1">Home</span>
+                   </button>
+                   <button class="flex flex-col items-center justify-center text-neutral-400">
+                       <i class="fa-regular fa-compass text-base"></i>
+                       <span class="text-[9px] font-bold mt-1">Explore</span>
+                   </button>
+                   <div class="relative w-12 h-12 flex justify-center items-center z-40">
+                       <button class="absolute -top-5 w-14 h-14 bg-warmRose-300 rounded-full text-white flex items-center justify-center text-xl shadow-medium border-4 border-white">🆘</button>
+                   </div>
+
+> ARMAN_a_999:
+                   <button class="flex flex-col items-center justify-center text-neutral-400">
+                       <i class="fa-regular fa-comment-dots"></i>
+                       <span class="text-[9px] font-bold mt-1">Chat</span>
+                   </button>
+                   <button class="flex flex-col items-center justify-center text-neutral-400">
+                       <div class="w-6 h-6 rounded-full bg-fama-500/10 flex items-center justify-center text-fama-500 text-xs"><i class="fa-regular fa-user"></i></div>
+                       <span class="text-[9px] font-bold mt-1">Profile</span>
+                   </button>
+               </div>
+               <!-- iOS Home bar -->
+               <div class="w-full h-5 flex justify-center items-center pb-2 bg-white shrink-0"><div class="w-32 h-1 bg-neutral-900 rounded-full"></div></div>
+           </div>
+       </div>
+ 
+       <!-- -->
+       <!-- ========================================== -->
+       <!-- SCREEN 4: SPECIALISTS (психологи.PNG)      -->
+       <!-- ========================================== -->
+       <div class="flex flex-col gap-3">
+           <div class="flex justify-between items-center px-2">
+               <span class="text-xs font-bold text-neutral-400 uppercase tracking-wider">04. Specialists Listing</span>
+               <span class="text-[10px] bg-neutral-800 text-fama-300 px-2 py-0.5 rounded font-mono">375x812</span>
+           </div>
+           <div class="figma-frame">
+               <!-- Status Bar -->
+               <div class="w-full h-11 px-6 pt-3 flex justify-between items-center text-xs font-semibold text-fama-950 z-30 select-none">
+                   <span>9:41</span>
+                   <div class="w-20 h-4 bg-black rounded-full mx-auto absolute left-1/2 transform -translate-x-1/2 top-3"></div>
+                   <div class="flex items-center gap-1.5"><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></div>
+               </div>
+ 
+               <!-- Header Navigation -->
+               <div class="px-6 py-1.5 flex justify-between items-center">
+                   <button class="w-8 h-8 rounded-full bg-white flex items-center justify-center text-fama-500 shadow-soft border border-neutral-100/50"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+                   <h3 class="font-serif text-xl font-bold text-fama-500">Specialists</h3>
+                   <button class="w-8 h-8 rounded-full bg-white flex items-center justify-center text-fama-500 shadow-soft border border-neutral-100/50"><i class="fa-solid fa-sliders text-xs"></i></button>
+               </div>
+ 
+               <!-- Filter Segment Tabs -->
+               <div class="px-6 py-3 flex gap-2.5 overflow-x-auto no-scrollbar">
+                   <button class="px-5 py-2 bg-fama-500 text-white font-semibold text-[10px] rounded-full shadow-soft whitespace-nowrap">All</button>
+                   <button class="px-5 py-2 bg-white text-neutral-400 font-medium text-[10px] rounded-full border border-neutral-100 whitespace-nowrap">Anxiety</button>
+                   <button class="px-5 py-2 bg-white text-neutral-400 font-medium text-[10px] rounded-full border border-neutral-100 whitespace-nowrap">Relationships</button>
+               </div>
+ 
+               <!-- Specialists Scroll List -->
+               <div class="flex-1 px-6 overflow-y-auto no-scrollbar space-y-3.5 pb-4">
+                   <!-- Specialist 1 -->
+                   <div class="bg-white rounded-3xl p-3.5 border border-neutral-100/60 shadow-soft">
+                       <div class="flex gap-3.5">
+                           <div class="w-16 h-20 rounded-2xl overflow-hidden shrink-0 relative bg-neutral-100">
+                               <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=200" class="w-full h-full object-cover">
+                               <span class="absolute top-1.5 left-1.5 bg-white/95 px-1.5 py-0.5 rounded-md text-[8px] font-bold text-fama-950 flex items-center gap-0.
+
+> ARMAN_a_999:
+5 shadow-sm"><i class="fa-solid fa-star text-amber-400 text-[8px]"></i> 4.9</span>
+                           </div>
+                           <div class="flex-1 flex flex-col justify-between">
+                               <div>
+                                   <h4 class="font-bold text-xs text-fama-950">Др. Елена Торн</h4>
+                                   <span class="text-[9px] text-neutral-400 uppercase tracking-wider block mt-0.5">Клинический психолог</span>
+                                   <div class="flex gap-1.5 mt-1.5">
+                                       <span class="px-2 py-0.5 bg-fama-50 text-fama-500 rounded text-[8px] font-semibold">Anxiety</span>
+                                       <span class="px-2 py-0.5 bg-fama-50 text-fama-500 rounded text-[8px] font-semibold">PTSD</span>
+                                   </div>
+                               </div>
+                               <div class="flex justify-between items-center mt-2">
+                                   <span class="text-xs font-bold text-fama-950">$120<span class="text-[9px] text-neutral-400 font-normal">/hr</span></span>
+                                   <button class="px-4 py-1.5 bg-fama-950 text-white text-[9px] font-bold rounded-xl hover:bg-neutral-800 transition">ЧИТАТЬ</button>
+                               </div>
+                           </div>
+                       </div>
+                   </div>
+ 
+                   <!-- Specialist 2 -->
+                   <div class="bg-white rounded-3xl p-3.5 border border-neutral-100/60 shadow-soft">
+                       <div class="flex gap-3.5">
+                           <div class="w-16 h-20 rounded-2xl overflow-hidden shrink-0 relative bg-neutral-100">
+                               <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=200" class="w-full h-full object-cover">
+                               <span class="absolute top-1.5 left-1.5 bg-white/95 px-1.5 py-0.5 rounded-md text-[8px] font-bold text-fama-950 flex items-center gap-0.5 shadow-sm"><i class="fa-solid fa-star text-amber-400 text-[8px]"></i> 4.8</span>
+                           </div>
+                           <div class="flex-1 flex flex-col justify-between">
+                               <div>
+                                   <h4 class="font-bold text-xs text-fama-950">Др. Амелия Роуз</h4>
+                                   <span class="text-[9px] text-neutral-400 uppercase tracking-wider block mt-0.5">Эксперт по отношениям</span>
+                                   <div class="flex gap-1.5 mt-1.5">
+                                       <span class="px-2 py-0.5 bg-fama-50 text-fama-500 rounded text-[8px] font-semibold">Couples</span>
+                                       <span class="px-2 py-0.5 bg-fama-50 text-fama-500 rounded text-[8px] font-semibold">Family</span>
+                                   </div>
+                               </div>
+                               <div class="flex justify-between items-center mt-2">
+                                   <span class="text-xs font-bold text-fama-950">$145<span class="text-[9px] text-neutral-400 font-normal">/hr</span></span>
+                                   <button class="px-4 py-1.5 bg-fama-950 text-white text-[9px] font-bold rounded-xl hover:bg-neutral-800 transition">ЧИТАТЬ</button>
+                               </div>
+                           </div>
+                       </div>
+                   </div>
+               </div>
+ 
+               <!-- Navigation -->
+               <div class="w-full h-20 bg-white/95 border-t border-neutral-100/80 flex justify-around items-center px-4 shrink-0 shadow-soft pb-2">
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-solid fa-leaf text-base"></i><span class="text-[9px] font-bold mt-1">Home</span></button>
+
+> ARMAN_a_999:
+                   <button class="flex flex-col items-center justify-center text-fama-500"><i class="fa-regular fa-compass text-base"></i><span class="text-[9px] font-bold mt-1">Explore</span></button>
+                   <div class="relative w-12 h-12 flex justify-center items-center"><button class="absolute -top-5 w-14 h-14 bg-warmRose-300 rounded-full text-white flex items-center justify-center text-xl shadow-medium border-4 border-white">🆘</button></div>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-regular fa-comment-dots"></i><span class="text-[9px] font-bold mt-1">Chat</span></button>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><div class="w-6 h-6 rounded-full bg-fama-500/10 flex items-center justify-center text-fama-500 text-xs"><i class="fa-regular fa-user"></i></div><span class="text-[9px] font-bold mt-1">Profile</span></button>
+               </div>
+               <div class="w-full h-5 flex justify-center items-center pb-2 bg-white shrink-0"><div class="w-32 h-1 bg-neutral-900 rounded-full"></div></div>
+           </div>
+       </div>
+ 
+       <!-- -->
+       <!-- ========================================== -->
+       <!-- SCREEN 5: BOOKING APPOINTMENT CALENDAR     -->
+       <!-- ========================================== -->
+       <div class="flex flex-col gap-3">
+           <div class="flex justify-between items-center px-2">
+               <span class="text-xs font-bold text-neutral-400 uppercase tracking-wider">05. Appointment Booking</span>
+               <span class="text-[10px] bg-neutral-800 text-fama-300 px-2 py-0.5 rounded font-mono">375x812</span>
+           </div>
+           <div class="figma-frame">
+               <!-- Status Bar -->
+               <div class="w-full h-11 px-6 pt-3 flex justify-between items-center text-xs font-semibold text-fama-950 z-30 select-none">
+                   <span>9:41</span>
+                   <div class="w-20 h-4 bg-black rounded-full mx-auto absolute left-1/2 transform -translate-x-1/2 top-3"></div>
+                   <div class="flex items-center gap-1.5"><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></div>
+               </div>
+ 
+               <div class="px-6 py-1.5 flex justify-between items-center">
+                   <button class="w-8 h-8 rounded-full bg-white flex items-center justify-center text-fama-500 shadow-soft border border-neutral-100/50"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+                   <h3 class="font-serif text-lg font-bold text-fama-500">Запись к психологу</h3>
+                   <div class="w-8 h-8"></div>
+               </div>
+ 
+               <div class="flex-1 px-6 overflow-y-auto no-scrollbar py-3 space-y-4">
+                   <div class="bg-fama-50 p-4 rounded-2xl border border-neutral-100/60">
+                       <h4 class="font-bold text-sm text-fama-950">Др. Елена Торн</h4>
+                       <span class="text-xs text-neutral-400 mt-1 block">$120 / час</span>
+                   </div>
+ 
+                   <!-- Interactive Days SELECT -->
+                   <div>
+                       <span class="block text-[10px] font-bold text-neutral-400 uppercase tracking-widest mb-2">Выбор Даты (Май 2026)</span>
+                       <div class="grid grid-cols-4 gap-2">
+                           <button class="p-3 bg-fama-500 text-white rounded-xl text-center shadow-soft">
+                               <span class="block text-[10px] opacity-85">Пн</span>
+                               <span class="text-xs font-bold mt-0.5">18</span>
+                           </button>
+                           <button class="p-3 bg-white border border-neutral-100 rounded-xl text-center">
+                               <span class="block text-[10px] text-neutral-400">Вт</span>
+                               <span class="text-xs font-bold text-fama-950 mt-0.5">19</span>
+                           </button>
+
+> ARMAN_a_999:
+                           <button class="p-3 bg-white border border-neutral-100 rounded-xl text-center">
+                               <span class="block text-[10px] text-neutral-400">Ср</span>
+                               <span class="text-xs font-bold text-fama-950 mt-0.5">20</span>
+                           </button>
+                           <button class="p-3 bg-white border border-neutral-100 rounded-xl text-center">
+                               <span class="block text-[10px] text-neutral-400">Чт</span>
+                               <span class="text-xs font-bold text-fama-950 mt-0.5">21</span>
+                           </button>
+                       </div>
+                   </div>
+ 
+                   <!-- Interactive Timeslots Select -->
+                   <div>
+                       <span class="block text-[10px] font-bold text-neutral-400 uppercase tracking-widest mb-2">Доступное Время</span>
+                       <div class="grid grid-cols-3 gap-2">
+                           <button class="py-2 bg-white border border-neutral-100 rounded-lg text-xs font-semibold text-neutral-700">10:00</button>
+                           <button class="py-2 bg-fama-500 text-white rounded-lg text-xs font-semibold shadow-soft">14:00</button>
+                           <button class="py-2 bg-white border border-neutral-100 rounded-lg text-xs font-semibold text-neutral-700">16:00</button>
+                       </div>
+                   </div>
+               </div>
+ 
+               <div class="p-6 bg-white shrink-0 border-t border-neutral-100">
+                   <button class="w-full bg-fama-500 text-white py-3.5 rounded-full text-xs font-bold uppercase tracking-wider shadow-soft">Записаться на сессию</button>
+               </div>
+           </div>
+       </div>
+ 
+       <!-- -->
+       <!-- ========================================== -->
+       <!-- SCREEN 6: LIBRARY MAIN (библиотека.PNG)    -->
+       <!-- ========================================== -->
+       <div class="flex flex-col gap-3">
+           <div class="flex justify-between items-center px-2">
+               <span class="text-xs font-bold text-neutral-400 uppercase tracking-wider">06. Library Carousel</span>
+               <span class="text-[10px] bg-neutral-800 text-fama-300 px-2 py-0.5 rounded font-mono">375x812</span>
+           </div>
+           <div class="figma-frame">
+               <!-- Status Bar -->
+               <div class="w-full h-11 px-6 pt-3 flex justify-between items-center text-xs font-semibold text-fama-950 z-30 select-none">
+                   <span>9:41</span>
+                   <div class="w-20 h-4 bg-black rounded-full mx-auto absolute left-1/2 transform -translate-x-1/2 top-3"></div>
+                   <div class="flex items-center gap-1.5"><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></div>
+               </div>
+ 
+               <!-- Header Title -->
+               <div class="px-6 py-1.5 text-center relative">
+                   <button class="absolute left-6 top-1 w-8 h-8 rounded-full bg-white flex items-center justify-center text-fama-500 shadow-soft border border-neutral-100/50"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+                   <h2 class="text-xl font-serif font-bold text-fama-950">Библиотека</h2>
+               </div>
+ 
+               <!-- Tabs -->
+               <div class="px-6 py-2.5 flex gap-2 overflow-x-auto no-scrollbar">
+                   <button class="px-5 py-2 bg-fama-950 text-white font-semibold text-[10px] rounded-full shadow-soft whitespace-nowrap">All Items</button>
+                   <button class="px-5 py-2 bg-white text-neutral-400 font-medium text-[10px] rounded-full border border-neutral-100 whitespace-nowrap">Mindfulness</button>
+                   <button class="px-5 py-2 bg-white text-neutral-400 font-medium text-[10px] rounded-full border border-neutral-100 whitespace-nowrap">Sleep</button>
+               </div>
+ 
+               <!-- Library Content Scroll -->
+
+> ARMAN_a_999:
+               <div class="flex-1 overflow-y-auto no-scrollbar space-y-5 py-2 pb-6">
+                   <!-- Book Covers Carousel (Exact Match to библиотека.PNG) -->
+                   <div class="px-6">
+                       <div class="flex gap-4 overflow-x-auto no-scrollbar py-2">
+                           <!-- Book Cover 1: Quiet Mind -->
+                           <div class="w-32 shrink-0 flex flex-col gap-2">
+                               <div class="h-40 bg-[#FAF1EC] rounded-2xl overflow-hidden shadow-soft relative flex items-center justify-center border border-neutral-100">
+                                   <div class="absolute top-2 left-2 text-[10px] text-fama-300"><i class="fa-solid fa-leaf"></i></div>
+                                   <div class="text-center p-3">
+                                       <h5 class="font-serif font-bold text-sm text-fama-950 leading-tight">Quiet Mind</h5>
+                                   </div>
+                                   <div class="absolute bottom-2.5 right-2.5 text-red-300 opacity-50 text-lg"><i class="fa-solid fa-seedling"></i></div>
+                               </div>
+                               <div>
+                                   <h6 class="font-bold text-[11px] text-fama-950 truncate">Quiet Mind</h6>
+                                   <span class="text-[9px] text-neutral-400">Emma L. Sterling</span>
+                                   <button class="w-full mt-1 py-1.5 bg-fama-50 text-fama-500 text-[9px] font-bold rounded-lg flex items-center justify-center gap-1"><i class="fa-solid fa-book-open"></i> Read</button>
+                               </div>
+                           </div>
+ 
+                           <!-- Book Cover 2: The Gentle Art -->
+                           <div class="w-32 shrink-0 flex flex-col gap-2">
+                               <div class="h-40 bg-white rounded-2xl overflow-hidden shadow-soft relative flex items-center justify-center border border-neutral-100">
+                                   <div class="text-center p-3">
+                                       <span class="block text-[8px] uppercase tracking-wider text-neutral-400 font-bold mb-1">THE</span>
+                                       <h5 class="font-serif font-bold text-sm text-fama-500 leading-tight">Gentle Art</h5>
+                                       <div class="w-12 h-6 border-b border-l border-fama-300/30 rounded-bl-full mx-auto mt-2"></div>
+                                   </div>
+                               </div>
+                               <div>
+                                   <h6 class="font-bold text-[11px] text-fama-950 truncate">The Gentle Art</h6>
+                                   <span class="text-[9px] text-neutral-400">Dr. Marcus Reed</span>
+                                   <button class="w-full mt-1 py-1.5 bg-fama-50 text-fama-500 text-[9px] font-bold rounded-lg flex items-center justify-center gap-1"><i class="fa-solid fa-book-open"></i> Read</button>
+                               </div>
+                           </div>
+                       </div>
+                   </div>
+ 
+                   <!-- Must Reads Section Header -->
+                   <div class="px-6 flex justify-between items-center">
+                       <span class="text-xs font-bold uppercase tracking-wider text-fama-950 font-serif">Must Reads</span>
+                       <button class="text-[9px] font-bold text-neutral-400 uppercase tracking-widest">See All</button>
+                   </div>
+ 
+                   <!-- Must Read Items -->
+                   <div class="px-6 space-y-3">
+                       <div class="bg-white rounded-2xl p-3 border border-neutral-100/40 shadow-soft flex items-center gap-3">
+                           <div class="w-12 h-16 bg-[#FAF1EC] rounded-lg shrink-0 flex items-center justify-center border border-neutral-100">
+                               <span class="font-serif font-bold text-[8px] text-fama-950">Quiet Mind</span>
+                           </div>
+                           <div class="flex-1">
+
+> ARMAN_a_999:
+                               <span class="text-[8px] bg-red-50 text-red-400 font-bold px-1.5 py-0.5 rounded-full uppercase tracking-wider">Mindfulness</span>
+                               <h4 class="font-bold text-xs text-fama-950 mt-1">5 привычек уверенной в себе женщины</h4>
+                               <p class="text-[9px] text-neutral-400 mt-0.5">Emma L. Sterling</p>
+                           </div>
+                       </div>
+                   </div>
+               </div>
+ 
+               <!-- Navigation -->
+               <div class="w-full h-20 bg-white/95 border-t border-neutral-100/80 flex justify-around items-center px-4 shrink-0 shadow-soft pb-2">
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-solid fa-leaf text-base"></i><span class="text-[9px] font-bold mt-1">Home</span></button>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-regular fa-compass text-base"></i><span class="text-[9px] font-bold mt-1">Explore</span></button>
+                   <div class="relative w-12 h-12 flex justify-center items-center"><button class="absolute -top-5 w-14 h-14 bg-warmRose-300 rounded-full text-white flex items-center justify-center text-xl shadow-medium border-4 border-white">🆘</button></div>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-regular fa-comment-dots"></i><span class="text-[9px] font-bold mt-1">Chat</span></button>
+                   <button class="flex flex-col items-center justify-center text-fama-500"><div class="w-6 h-6 rounded-full bg-fama-500/10 flex items-center justify-center text-fama-500 text-xs"><i class="fa-regular fa-user"></i></div><span class="text-[9px] font-bold mt-1">Profile</span></button>
+               </div>
+               <div class="w-full h-5 flex justify-center items-center pb-2 bg-white shrink-0"><div class="w-32 h-1 bg-neutral-900 rounded-full"></div></div>
+           </div>
+       </div>
+ 
+       <!-- -->
+       <!-- ========================================== -->
+       <!-- SCREEN 7: BOOK READER SCREEN               -->
+       <!-- ========================================== -->
+       <div class="flex flex-col gap-3">
+           <div class="flex justify-between items-center px-2">
+               <span class="text-xs font-bold text-neutral-400 uppercase tracking-wider">07. Article Reader</span>
+               <span class="text-[10px] bg-neutral-800 text-fama-300 px-2 py-0.5 rounded font-mono">375x812</span>
+           </div>
+           <div class="figma-frame">
+               <!-- Status Bar -->
+               <div class="w-full h-11 px-6 pt-3 flex justify-between items-center text-xs font-semibold text-fama-950 z-30 select-none">
+                   <span>9:41</span>
+                   <div class="w-20 h-4 bg-black rounded-full mx-auto absolute left-1/2 transform -translate-x-1/2 top-3"></div>
+                   <div class="flex items-center gap-1.5"><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></div>
+               </div>
+ 
+               <div class="px-6 py-1.5 flex justify-between items-center bg-white border-b border-neutral-100/80">
+                   <button class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-fama-500"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+                   <span class="text-xs font-semibold text-fama-950">Quiet Mind</span>
+                   <button class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-fama-500"><i class="fa-solid fa-bookmark text-xs text-warmRose-300"></i></button>
+               </div>
+ 
+               <!-- Reader Text Scroll Area -->
+               <div class="flex-1 px-6 py-4 overflow-y-auto no-scrollbar bg-white text-neutral-800 space-y-4">
+                   <h3 class="font-serif text-lg font-bold text-fama-950">Часть 1: Осознанность в большом городе</h3>
+
+> ARMAN_a_999:
+                   <p class="text-xs leading-relaxed text-neutral-600">Гармония с собой начинается не с уединения в тихом саду, а со способности находить покой среди шума мегаполиса. Каждый из нас сталкивается с десятками стрессовых факторов ежедневно.</p>
+                   <p class="text-xs leading-relaxed text-neutral-600">Осознанное дыхание на 4 счета — проверенный инструмент нейробиологии для снятия мышечного напряжения. Попробуйте прямо сейчас: вдох через нос (4с), задержка (4с), выдох через рот (4с).</p>
+                   <p class="text-xs leading-relaxed text-neutral-600">Наши мысли подобны облакам на небе. Они приходят и уходят, но небо всегда остается чистым и неизменным. Помните об этом.</p>
+               </div>
+ 
+               <!-- Bottom Tab Nav -->
+               <div class="w-full h-20 bg-white/95 border-t border-neutral-100/80 flex justify-around items-center px-4 shrink-0 shadow-soft pb-2">
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-solid fa-leaf text-base"></i><span class="text-[9px] font-bold mt-1">Home</span></button>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-regular fa-compass text-base"></i><span class="text-[9px] font-bold mt-1">Explore</span></button>
+                   <div class="relative w-12 h-12 flex justify-center items-center"><button class="absolute -top-5 w-14 h-14 bg-warmRose-300 rounded-full text-white flex items-center justify-center text-xl shadow-medium border-4 border-white">🆘</button></div>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-regular fa-comment-dots"></i><span class="text-[9px] font-bold mt-1">Chat</span></button>
+                   <button class="flex flex-col items-center justify-center text-fama-500"><div class="w-6 h-6 rounded-full bg-fama-500/10 flex items-center justify-center text-fama-500 text-xs"><i class="fa-regular fa-user"></i></div><span class="text-[9px] font-bold mt-1">Profile</span></button>
+               </div>
+               <div class="w-full h-5 flex justify-center items-center pb-2 bg-white shrink-0"><div class="w-32 h-1 bg-neutral-900 rounded-full"></div></div>
+           </div>
+       </div>
+ 
+       <!-- -->
+       <!-- ========================================== -->
+       <!-- SCREEN 8: FITNESS MAIN                     -->
+       <!-- ========================================== -->
+       <div class="flex flex-col gap-3">
+           <div class="flex justify-between items-center px-2">
+               <span class="text-xs font-bold text-neutral-400 uppercase tracking-wider">08. Fitness Studio</span>
+               <span class="text-[10px] bg-neutral-800 text-fama-300 px-2 py-0.5 rounded font-mono">375x812</span>
+           </div>
+           <div class="figma-frame">
+               <!-- Status Bar -->
+               <div class="w-full h-11 px-6 pt-3 flex justify-between items-center text-xs font-semibold text-fama-950 z-30 select-none">
+                   <span>9:41</span>
+                   <div class="w-20 h-4 bg-black rounded-full mx-auto absolute left-1/2 transform -translate-x-1/2 top-3"></div>
+                   <div class="flex items-center gap-1.5"><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></div>
+               </div>
+ 
+               <div class="px-6 py-1.5 flex justify-between items-center">
+                   <button class="w-8 h-8 rounded-full bg-white flex items-center justify-center text-fama-500 shadow-soft border border-neutral-100/50"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+                   <h3 class="font-serif text-xl font-bold text-fama-500">Fitness & Yoga</h3>
+                   <div class="w-8 h-8"></div>
+               </div>
+ 
+               <!-- Workout List -->
+               <div class="flex-1 px-6 overflow-y-auto no-scrollbar space-y-4 py-3">
+                   <div class="bg-white rounded-3xl overflow-hidden border border-neutral-100 shadow-soft">
+
+> ARMAN_a_999:
+                       <div class="h-32 bg-slate-100 relative">
+                           <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&q=80&w=400" class="w-full h-full object-cover">
+                           <span class="absolute top-2.5 left-2.5 bg-fama-500 text-white text-[9px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">Aura Women Fitness</span>
+                       </div>
+                       <div class="p-3.5">
+                           <h4 class="font-bold text-xs text-fama-950">Мягкий пилатес и заземление</h4>
+                           <p class="text-[10px] text-neutral-400 mt-1 flex items-center gap-1"><i class="fa-solid fa-location-dot text-fama-500"></i> ул. Ленина, 10</p>
+                           <button class="w-full mt-3 py-2 bg-fama-950 text-white text-[10px] font-bold rounded-xl">Записаться</button>
+                       </div>
+                   </div>
+               </div>
+ 
+               <div class="w-full h-20 bg-white/95 border-t border-neutral-100/80 flex justify-around items-center px-4 shrink-0 shadow-soft pb-2">
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-solid fa-leaf text-base"></i><span class="text-[9px] font-bold mt-1">Home</span></button>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-regular fa-compass text-base"></i><span class="text-[9px] font-bold mt-1">Explore</span></button>
+                   <div class="relative w-12 h-12 flex justify-center items-center"><button class="absolute -top-5 w-14 h-14 bg-warmRose-300 rounded-full text-white flex items-center justify-center text-xl shadow-medium border-4 border-white">🆘</button></div>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-regular fa-comment-dots"></i><span class="text-[9px] font-bold mt-1">Chat</span></button>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><div class="w-6 h-6 rounded-full bg-fama-500/10 flex items-center justify-center text-fama-500 text-xs"><i class="fa-regular fa-user"></i></div><span class="text-[9px] font-bold mt-1">Profile</span></button>
+               </div>
+               <div class="w-full h-5 flex justify-center items-center pb-2 bg-white shrink-0"><div class="w-32 h-1 bg-neutral-900 rounded-full"></div></div>
+           </div>
+       </div>
+ 
+       <!-- -->
+       <!-- ========================================== -->
+       <!-- SCREEN 9: EVENTS & AFISHA                  -->
+       <!-- ========================================== -->
+       <div class="flex flex-col gap-3">
+           <div class="flex justify-between items-center px-2">
+               <span class="text-xs font-bold text-neutral-400 uppercase tracking-wider">09. Events Schedule</span>
+               <span class="text-[10px] bg-neutral-800 text-fama-300 px-2 py-0.5 rounded font-mono">375x812</span>
+           </div>
+           <div class="figma-frame">
+               <!-- Status Bar -->
+               <div class="w-full h-11 px-6 pt-3 flex justify-between items-center text-xs font-semibold text-fama-950 z-30 select-none">
+                   <span>9:41</span>
+                   <div class="w-20 h-4 bg-black rounded-full mx-auto absolute left-1/2 transform -translate-x-1/2 top-3"></div>
+                   <div class="flex items-center gap-1.5"><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></div>
+               </div>
+ 
+               <div class="px-6 py-1.5 flex justify-between items-center">
+                   <button class="w-8 h-8 rounded-full bg-white flex items-center justify-center text-fama-500 shadow-soft border border-neutral-100/50"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+                   <h3 class="font-serif text-xl font-bold text-fama-500">Афиша событий</h3>
+                   <div class="w-8 h-8"></div>
+               </div>
+ 
+
+> ARMAN_a_999:
+               <!-- Event Grid -->
+               <div class="flex-1 px-6 overflow-y-auto no-scrollbar py-3 space-y-4">
+                   <div class="bg-white rounded-3xl overflow-hidden border border-neutral-100 shadow-soft">
+                       <div class="h-32 bg-slate-100 relative">
+                           <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&q=80&w=400" class="w-full h-full object-cover">
+                           <span class="absolute bottom-2 left-2 bg-warmRose-300 text-white text-[9px] font-bold px-2.5 py-1 rounded-lg">25 Марта, 20:00</span>
+                       </div>
+                       <div class="p-3.5 flex justify-between items-center">
+                           <div>
+                               <h4 class="font-bold text-xs text-fama-950">Концерт Zivert</h4>
+                               <span class="text-[9px] text-neutral-400">КЗ «Москва»</span>
+                           </div>
+                           <button class="px-4 py-2 bg-fama-500 text-white text-[10px] font-bold rounded-xl">Купить</button>
+                       </div>
+                   </div>
+               </div>
+ 
+               <!-- Navigation -->
+               <div class="w-full h-20 bg-white/95 border-t border-neutral-100/80 flex justify-around items-center px-4 shrink-0 shadow-soft pb-2">
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-solid fa-leaf text-base"></i><span class="text-[9px] font-bold mt-1">Home</span></button>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-regular fa-compass text-base"></i><span class="text-[9px] font-bold mt-1">Explore</span></button>
+                   <div class="relative w-12 h-12 flex justify-center items-center"><button class="absolute -top-5 w-14 h-14 bg-warmRose-300 rounded-full text-white flex items-center justify-center text-xl shadow-medium border-4 border-white">🆘</button></div>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-regular fa-comment-dots"></i><span class="text-[9px] font-bold mt-1">Chat</span></button>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><div class="w-6 h-6 rounded-full bg-fama-500/10 flex items-center justify-center text-fama-500 text-xs"><i class="fa-regular fa-user"></i></div><span class="text-[9px] font-bold mt-1">Profile</span></button>
+               </div>
+               <div class="w-full h-5 flex justify-center items-center pb-2 bg-white shrink-0"><div class="w-32 h-1 bg-neutral-900 rounded-full"></div></div>
+           </div>
+       </div>
+ 
+       <!-- -->
+       <!-- ========================================== -->
+       <!-- SCREEN 10: CHATS COMPOSER & HISTORY        -->
+       <!-- ========================================== -->
+       <div class="flex flex-col gap-3">
+           <div class="flex justify-between items-center px-2">
+               <span class="text-xs font-bold text-neutral-400 uppercase tracking-wider">10. Support Chat</span>
+               <span class="text-[10px] bg-neutral-800 text-fama-300 px-2 py-0.5 rounded font-mono">375x812</span>
+           </div>
+           <div class="figma-frame">
+               <!-- Status Bar -->
+               <div class="w-full h-11 px-6 pt-3 flex justify-between items-center text-xs font-semibold text-fama-950 z-30 select-none">
+                   <span>9:41</span>
+                   <div class="w-20 h-4 bg-black rounded-full mx-auto absolute left-1/2 transform -translate-x-1/2 top-3"></div>
+                   <div class="flex items-center gap-1.5"><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></div>
+               </div>
+ 
+               <div class="px-6 py-1.5 flex justify-between items-center border-b border-neutral-100 bg-white">
+
+> ARMAN_a_999:
+                   <button class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-fama-500"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+                   <div class="text-center">
+                       <h4 class="font-bold text-xs text-fama-950">Чат «Поддержка»</h4>
+                       <span class="text-[8px] text-neutral-400 block font-medium">Безопасное комьюнити девушек</span>
+                   </div>
+                   <button class="text-fama-500 text-sm"><i class="fa-solid fa-triangle-exclamation"></i></button>
+               </div>
+ 
+               <!-- Chat Feed -->
+               <div class="flex-1 p-4 overflow-y-auto no-scrollbar bg-neutral-50/50 space-y-3">
+                   <div class="flex gap-2 max-w-[80%]">
+                       <div class="w-8 h-8 rounded-full bg-fama-100 text-[10px] font-bold text-fama-600 flex items-center justify-center">A</div>
+                       <div class="bg-white p-3 rounded-2xl rounded-tl-none border border-neutral-100/50 text-xs text-neutral-700 leading-snug shadow-sm">
+                           <span class="block text-[8px] font-bold text-fama-500 mb-0.5">Алина</span>
+                           Девочки, привет! Как справляетесь с весенней усталостью?
+                       </div>
+                   </div>
+                   <div class="flex gap-2 max-w-[80%]">
+                       <div class="w-8 h-8 rounded-full bg-lavender-100 text-[10px] font-bold text-lavender-400 flex items-center justify-center">M</div>
+                       <div class="bg-white p-3 rounded-2xl rounded-tl-none border border-neutral-100/50 text-xs text-neutral-700 leading-snug shadow-sm">
+                           <span class="block text-[8px] font-bold text-lavender-400 mb-0.5">Милана</span>
+                           Ой, я пью витамин D и гуляю по вечерам, очень помогает заземлиться!
+                       </div>
+                   </div>
+               </div>
+ 
+               <!-- Chat Input bar -->
+               <div class="p-3 bg-white border-t border-neutral-100 flex items-center gap-2">
+                   <input type="text" placeholder="Напишите в чат..." class="flex-1 px-4 py-2.5 bg-neutral-50 border-none rounded-full text-xs focus:outline-none">
+                   <button class="w-9 h-9 rounded-full bg-fama-500 text-white flex items-center justify-center"><i class="fa-solid fa-paper-plane text-xs"></i></button>
+               </div>
+ 
+               <div class="w-full h-20 bg-white/95 border-t border-neutral-100/80 flex justify-around items-center px-4 shrink-0 shadow-soft pb-2">
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-solid fa-leaf text-base"></i><span class="text-[9px] font-bold mt-1">Home</span></button>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-regular fa-compass text-base"></i><span class="text-[9px] font-bold mt-1">Explore</span></button>
+                   <div class="relative w-12 h-12 flex justify-center items-center"><button class="absolute -top-5 w-14 h-14 bg-warmRose-300 rounded-full text-white flex items-center justify-center text-xl shadow-medium border-4 border-white">🆘</button></div>
+                   <button class="flex flex-col items-center justify-center text-fama-500"><i class="fa-regular fa-comment-dots text-base"></i><span class="text-[9px] font-bold mt-1">Chat</span></button>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><div class="w-6 h-6 rounded-full bg-fama-500/10 flex items-center justify-center text-fama-500 text-xs"><i class="fa-regular fa-user"></i></div><span class="text-[9px] font-bold mt-1">Profile</span></button>
+               </div>
+               <div class="w-full h-5 flex justify-center items-center pb-2 bg-white shrink-0"><div class="w-32 h-1 bg-neutral-900 rounded-full"></div></div>
+           </div>
+       </div>
+ 
+       <!-- -->
+       <!-- ========================================== -->
+
+> ARMAN_a_999:
+       <!-- SCREEN 11: AI CHAT ASSISTANT               -->
+       <!-- ========================================== -->
+       <div class="flex flex-col gap-3">
+           <div class="flex justify-between items-center px-2">
+               <span class="text-xs font-bold text-neutral-400 uppercase tracking-wider">11. AI Companion Chat</span>
+               <span class="text-[10px] bg-neutral-800 text-fama-300 px-2 py-0.5 rounded font-mono">375x812</span>
+           </div>
+           <div class="figma-frame">
+               <!-- Status Bar -->
+               <div class="w-full h-11 px-6 pt-3 flex justify-between items-center text-xs font-semibold text-fama-950 z-30 select-none">
+                   <span>9:41</span>
+                   <div class="w-20 h-4 bg-black rounded-full mx-auto absolute left-1/2 transform -translate-x-1/2 top-3"></div>
+                   <div class="flex items-center gap-1.5"><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></div>
+               </div>
+ 
+               <div class="px-6 py-1.5 flex justify-between items-center border-b border-neutral-100 bg-white">
+                   <button class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-fama-500"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+                   <div class="text-center">
+                       <h4 class="font-bold text-xs text-fama-950">AI Помощница FAMA</h4>
+                       <span class="text-[8px] text-fama-500 block font-medium">Всегда готова поддержать 🌸</span>
+                   </div>
+                   <button class="text-[9px] font-bold text-fama-500 uppercase">Очистить</button>
+               </div>
+ 
+               <!-- AI Chat message feed -->
+               <div class="flex-1 p-4 overflow-y-auto no-scrollbar bg-neutral-50/50 space-y-4">
+                   <div class="flex gap-2.5 max-w-[85%]">
+                       <div class="w-8 h-8 rounded-full bg-fama-100 flex items-center justify-center text-fama-500 text-sm">✨</div>
+                       <div class="bg-white p-3.5 rounded-2xl rounded-tl-none border border-neutral-100/50 text-xs text-neutral-700 leading-snug shadow-sm">
+                           Привет! Я твоя ИИ Помощница FAMA. Я умею помогать при тревоге, подбирать психологическую литературу и предлагать дыхательные практики. Как ты себя чувствуешь?
+                       </div>
+                   </div>
+               </div>
+ 
+               <!-- Chat Suggestions Chips -->
+               <div class="px-4 py-2 bg-white border-t border-neutral-50 flex gap-1.5 overflow-x-auto no-scrollbar shrink-0">
+                   <button class="px-3.5 py-1.5 bg-fama-50 text-fama-700 text-[9px] font-semibold rounded-full whitespace-nowrap">Как убрать стресс?</button>
+                   <button class="px-3.5 py-1.5 bg-fama-50 text-fama-700 text-[9px] font-semibold rounded-full whitespace-nowrap">Посоветуй йогу</button>
+               </div>
+ 
+               <!-- Chat Input -->
+               <div class="p-3 bg-white border-t border-neutral-100 flex items-center gap-2">
+                   <input type="text" placeholder="Что вас беспокоит?..." class="flex-1 px-4 py-2.5 bg-fama-50 border-none rounded-full text-xs focus:outline-none">
+                   <button class="w-9 h-9 rounded-full bg-fama-500 text-white flex items-center justify-center"><i class="fa-solid fa-arrow-up text-xs"></i></button>
+               </div>
+ 
+               <div class="w-full h-20 bg-white/95 border-t border-neutral-100/80 flex justify-around items-center px-4 shrink-0 shadow-soft pb-2">
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-solid fa-leaf text-base"></i><span class="text-[9px] font-bold mt-1">Home</span></button>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-regular fa-compass text-base"></i><span class="text-[9px] font-bold mt-1">Explore</span></button>
+
+> ARMAN_a_999:
+                   <div class="relative w-12 h-12 flex justify-center items-center"><button class="absolute -top-5 w-14 h-14 bg-warmRose-300 rounded-full text-white flex items-center justify-center text-xl shadow-medium border-4 border-white">🆘</button></div>
+                   <button class="flex flex-col items-center justify-center text-fama-500"><i class="fa-regular fa-comment-dots text-base"></i><span class="text-[9px] font-bold mt-1">Chat</span></button>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><div class="w-6 h-6 rounded-full bg-fama-500/10 flex items-center justify-center text-fama-500 text-xs"><i class="fa-regular fa-user"></i></div><span class="text-[9px] font-bold mt-1">Profile</span></button>
+               </div>
+               <div class="w-full h-5 flex justify-center items-center pb-2 bg-white shrink-0"><div class="w-32 h-1 bg-neutral-900 rounded-full"></div></div>
+           </div>
+       </div>
+ 
+       <!-- -->
+       <!-- ========================================== -->
+       <!-- SCREEN 12: MUSIC & MEDITATIONS ACTIVE PLAY -->
+       <!-- ========================================== -->
+       <div class="flex flex-col gap-3">
+           <div class="flex justify-between items-center px-2">
+               <span class="text-xs font-bold text-neutral-400 uppercase tracking-wider">12. Active Relax Player</span>
+               <span class="text-[10px] bg-neutral-800 text-fama-300 px-2 py-0.5 rounded font-mono">375x812</span>
+           </div>
+           <div class="figma-frame bg-fama-950 text-white">
+               <!-- Status Bar -->
+               <div class="w-full h-11 px-6 pt-3 flex justify-between items-center text-xs font-semibold text-fama-300 z-30 select-none">
+                   <span>9:41</span>
+                   <div class="w-20 h-4 bg-black rounded-full mx-auto absolute left-1/2 transform -translate-x-1/2 top-3"></div>
+                   <div class="flex items-center gap-1.5"><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></div>
+               </div>
+ 
+               <!-- Header navigation -->
+               <div class="px-6 py-1.5 flex justify-between items-center">
+                   <button class="w-8 h-8 rounded-full bg-white/10 text-white flex items-center justify-center"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+                   <span class="text-[10px] font-bold uppercase tracking-widest text-fama-300">Медитации</span>
+                   <div class="w-8 h-8"></div>
+               </div>
+ 
+               <!-- Active player central block -->
+               <div class="flex-1 flex flex-col justify-center items-center px-6">
+                   <!-- Disk visualization -->
+                   <div class="w-40 h-40 rounded-full bg-fama-500/10 border border-fama-500/30 flex items-center justify-center relative mb-8">
+                       <div class="absolute inset-0 rounded-full bg-fama-500/5 scale-110 pointer-events-none"></div>
+                       <!-- Simple visual audio waves -->
+                       <div class="flex items-end gap-1.5 h-16 opacity-70">
+                           <div class="w-1 bg-fama-300 rounded-full h-8 animate-pulse"></div>
+                           <div class="w-1 bg-fama-200 rounded-full h-12 animate-pulse"></div>
+                           <div class="w-1 bg-white rounded-full h-14 animate-pulse"></div>
+                           <div class="w-1 bg-fama-200 rounded-full h-10 animate-pulse"></div>
+                           <div class="w-1 bg-fama-300 rounded-full h-6 animate-pulse"></div>
+                       </div>
+                   </div>
+ 
+                   <h4 class="font-serif text-lg font-bold">Медитация перед сном</h4>
+                   <span class="text-xs text-fama-300 mt-1">Расслабление и покой</span>
+ 
+                   <!-- Time Tracker -->
+                   <div class="w-full mt-6">
+                       <div class="h-1 bg-white/10 rounded-full overflow-hidden mb-2">
+
+> ARMAN_a_999:
+                           <div class="h-full bg-fama-300 w-1/3"></div>
+                       </div>
+                       <div class="flex justify-between text-[10px] text-fama-300">
+                           <span>01:14</span>
+                           <span>04:30</span>
+                       </div>
+                   </div>
+ 
+                   <!-- Player Core Action Row -->
+                   <div class="flex items-center gap-6 mt-6 text-white">
+                       <button class="text-fama-300 hover:text-white"><i class="fa-solid fa-backward-step text-lg"></i></button>
+                       <button class="w-14 h-14 bg-fama-500 hover:bg-fama-600 rounded-full text-white flex items-center justify-center shadow-md"><i class="fa-solid fa-pause text-xl"></i></button>
+                       <button class="text-fama-300 hover:text-white"><i class="fa-solid fa-forward-step text-lg"></i></button>
+                   </div>
+               </div>
+ 
+               <div class="w-full h-20 bg-white/95 border-t border-neutral-100/80 flex justify-around items-center px-4 shrink-0 shadow-soft pb-2 text-fama-950">
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-solid fa-leaf text-base"></i><span class="text-[9px] font-bold mt-1">Home</span></button>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-regular fa-compass text-base"></i><span class="text-[9px] font-bold mt-1">Explore</span></button>
+                   <div class="relative w-12 h-12 flex justify-center items-center"><button class="absolute -top-5 w-14 h-14 bg-warmRose-300 rounded-full text-white flex items-center justify-center text-xl shadow-medium border-4 border-white">🆘</button></div>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-regular fa-comment-dots text-base"></i><span class="text-[9px] font-bold mt-1">Chat</span></button>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><div class="w-6 h-6 rounded-full bg-fama-500/10 flex items-center justify-center text-fama-500 text-xs"><i class="fa-regular fa-user"></i></div><span class="text-[9px] font-bold mt-1">Profile</span></button>
+               </div>
+               <div class="w-full h-5 flex justify-center items-center pb-2 bg-white shrink-0"><div class="w-32 h-1 bg-neutral-900 rounded-full"></div></div>
+           </div>
+       </div>
+ 
+       <!-- -->
+       <!-- ========================================== -->
+       <!-- SCREEN 13: SOS ACTIVE PANIC PANEL          -->
+       <!-- ========================================== -->
+       <div class="flex flex-col gap-3">
+           <div class="flex justify-between items-center px-2">
+               <span class="text-xs font-bold text-neutral-400 uppercase tracking-wider">13. SOS Panel</span>
+               <span class="text-[10px] bg-neutral-800 text-fama-300 px-2 py-0.5 rounded font-mono">375x812</span>
+           </div>
+           <div class="figma-frame bg-warmRose-50">
+               <!-- Status Bar -->
+               <div class="w-full h-11 px-6 pt-3 flex justify-between items-center text-xs font-semibold text-fama-950 z-30 select-none">
+                   <span>9:41</span>
+                   <div class="w-20 h-4 bg-black rounded-full mx-auto absolute left-1/2 transform -translate-x-1/2 top-3"></div>
+                   <div class="flex items-center gap-1.5"><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></div>
+               </div>
+ 
+               <div class="px-6 py-1.5 flex justify-between items-center">
+                   <button class="w-8 h-8 rounded-full bg-white text-warmRose-300 flex items-center justify-center shadow-soft"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+                   <h3 class="font-serif text-lg font-bold text-fama-950">Экстренная помощь</h3>
+                   <div class="w-8 h-8"></div>
+               </div>
+ 
+
+> ARMAN_a_999:
+               <div class="flex-1 px-6 overflow-y-auto no-scrollbar py-3 space-y-4">
+                   <!-- Dynamic breath tracker widget -->
+                   <div class="bg-white rounded-3xl p-5 text-center shadow-soft">
+                       <span class="block text-[10px] font-bold text-warmRose-300 uppercase tracking-widest mb-3">Дыхание при тревоге</span>
+                       <!-- Breathing expand circle -->
+                       <div class="w-28 h-28 bg-warmRose-100/50 rounded-full mx-auto flex items-center justify-center relative mb-4">
+                           <div class="absolute inset-0 bg-warmRose-300/20 rounded-full pointer-events-none scale-100"></div>
+                           <span class="text-xs font-bold text-warmRose-300 relative z-10 uppercase tracking-wider">Вдох</span>
+                       </div>
+                       <p class="text-xs text-neutral-500 leading-relaxed px-2">Потренируйте дыхание по циклам Вдох-Выдох, чтобы нормализовать пульс и снять напряжение.</p>
+                   </div>
+ 
+                   <!-- Hotline numbers lists -->
+                   <div class="space-y-2.5">
+                       <span class="block text-[10px] font-bold text-neutral-400 uppercase tracking-widest">Телефоны Доверия</span>
+                       
+                       <a href="tel:150" class="p-3.5 bg-white border border-neutral-100/60 rounded-2xl flex justify-between items-center shadow-soft text-left">
+                           <div>
+                               <h4 class="font-bold text-xs text-fama-950">Линия доверия</h4>
+                               <span class="text-[9px] text-neutral-400 block mt-0.5">Круглосуточная бесплатная помощь</span>
+                           </div>
+                           <span class="text-xs font-bold text-warmRose-300 flex items-center gap-1.5"><i class="fa-solid fa-phone"></i> 150</span>
+                       </a>
+ 
+                       <button class="w-full p-3.5 bg-white border border-neutral-100/60 rounded-2xl flex justify-between items-center shadow-soft text-left">
+                           <div>
+                               <h4 class="font-bold text-xs text-fama-950">Выслать геопозицию</h4>
+                               <span class="text-[9px] text-neutral-400 block mt-0.5">Уведомить доверенные контакты по SMS</span>
+                           </div>
+                           <span class="text-xs font-bold text-fama-500"><i class="fa-solid fa-location-dot"></i></span>
+                       </button>
+                   </div>
+               </div>
+ 
+               <div class="w-full h-5 flex justify-center items-center pb-2 bg-warmRose-50"><div class="w-32 h-1 bg-neutral-900 rounded-full"></div></div>
+           </div>
+       </div>
+ 
+       <!-- -->
+       <!-- ========================================== -->
+       <!-- SCREEN 14: USER PROFILE & SETTINGS         -->
+       <!-- ========================================== -->
+       <div class="flex flex-col gap-3">
+           <div class="flex justify-between items-center px-2">
+               <span class="text-xs font-bold text-neutral-400 uppercase tracking-wider">14. Account Profile</span>
+               <span class="text-[10px] bg-neutral-800 text-fama-300 px-2 py-0.5 rounded font-mono">375x812</span>
+           </div>
+           <div class="figma-frame">
+               <!-- Status Bar -->
+               <div class="w-full h-11 px-6 pt-3 flex justify-between items-center text-xs font-semibold text-fama-950 z-30 select-none">
+                   <span>9:41</span>
+                   <div class="w-20 h-4 bg-black rounded-full mx-auto absolute left-1/2 transform -translate-x-1/2 top-3"></div>
+                   <div class="flex items-center gap-1.5"><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></div>
+               </div>
+ 
+               <div class="px-6 py-1.5 flex justify-between items-center">
+
+> ARMAN_a_999:
+                   <button class="w-8 h-8 rounded-full bg-white flex items-center justify-center text-fama-500 shadow-soft border border-neutral-100/50"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+                   <h3 class="font-serif text-xl font-bold text-fama-500">Профиль</h3>
+                   <div class="w-8 h-8"></div>
+               </div>
+ 
+               <div class="flex-1 px-6 overflow-y-auto no-scrollbar py-3 space-y-4">
+                   <div class="bg-white rounded-3xl p-4 border border-neutral-100/60 shadow-soft flex items-center gap-4">
+                       <div class="w-14 h-14 rounded-full overflow-hidden shrink-0 border-2 border-fama-100">
+                           <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=150" class="w-full h-full object-cover">
+                       </div>
+                       <div>
+                           <h4 class="font-serif text-sm font-bold text-fama-950">Sofia</h4>
+                           <span class="text-[10px] text-neutral-400 block">Verified Woman App</span>
+                       </div>
+                   </div>
+ 
+                   <!-- Options list -->
+                   <div class="space-y-2.5">
+                       <button class="w-full p-4 bg-white rounded-2xl border border-neutral-100/60 flex justify-between items-center text-xs font-semibold shadow-soft">
+                           <span class="flex items-center gap-2 text-fama-950"><i class="fa-solid fa-circle-half-stroke text-fama-500"></i> Темная тема</span>
+                           <div class="w-8 h-4 rounded-full bg-fama-100 flex items-center p-0.5">
+                               <div class="w-3.5 h-3.5 rounded-full bg-white shadow-soft"></div>
+                           </div>
+                       </button>
+ 
+                       <button class="w-full p-4 bg-white rounded-2xl border border-neutral-100/60 flex justify-between items-center text-xs font-semibold shadow-soft">
+                           <span class="flex items-center gap-2 text-fama-950"><i class="fa-solid fa-bell text-fama-500"></i> Пуш-уведомления</span>
+                           <div class="w-8 h-4 rounded-full bg-fama-500 flex items-center p-0.5 justify-end">
+                               <div class="w-3.5 h-3.5 rounded-full bg-white shadow-soft"></div>
+                           </div>
+                       </button>
+                   </div>
+               </div>
+ 
+               <div class="w-full h-20 bg-white/95 border-t border-neutral-100/80 flex justify-around items-center px-4 shrink-0 shadow-soft pb-2">
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-solid fa-leaf text-base"></i><span class="text-[9px] font-bold mt-1">Home</span></button>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-regular fa-compass text-base"></i><span class="text-[9px] font-bold mt-1">Explore</span></button>
+                   <div class="relative w-12 h-12 flex justify-center items-center"><button class="absolute -top-5 w-14 h-14 bg-warmRose-300 rounded-full text-white flex items-center justify-center text-xl shadow-medium border-4 border-white">🆘</button></div>
+                   <button class="flex flex-col items-center justify-center text-neutral-400"><i class="fa-regular fa-comment-dots text-base"></i><span class="text-[9px] font-bold mt-1">Chat</span></button>
+                   <button class="flex flex-col items-center justify-center text-fama-500"><div class="w-6 h-6 rounded-full bg-fama-500/10 flex items-center justify-center text-fama-500 text-xs"><i class="fa-regular fa-user"></i></div><span class="text-[9px] font-bold mt-1">Profile</span></button>
+               </div>
+               <div class="w-full h-5 flex justify-center items-center pb-2 bg-white shrink-0"><div class="w-32 h-1 bg-neutral-900 rounded-full"></div></div>
+           </div>
+       </div>
+</head>
+<body>
